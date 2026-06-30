@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0212/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0212/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清僊府瓊林經
+  date: '2015-08-29 03:00:12.376094'
+  source:
+    repository: kanripo
+    path: KR5g0212
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0212_000-ZTDZ.yaml, hash: 'sha256:0662a7865a3366cd366976d20a1c39b658dd7cc66bff836bddc738e5c01231d7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0212_000-ZTDZ.markers.yaml, hash: 'sha256:4a6bdd09b29478e42d80ccf99ff2be4b999cb7395542f7d340ebfa5c76c04d27'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0212_SJB_000-340293a
+    span:
+    - body
+    - 0
+    - 7661
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:c0c3cbdc7e334015de9b914f777dddc644ec480123eaf8bc1292852ef589bdec
